@@ -3,8 +3,8 @@
   "use strict";
 
   var BUSINESS = {
-    phoneE164: "+12092219788",
-    phoneDisplay: "(209) 221-9788",
+    phoneE164: "+13502290540",
+    phoneDisplay: "(350) 229-0540",
     email: "info@jumperjim.com"
   };
 
